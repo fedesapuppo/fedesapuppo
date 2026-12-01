@@ -12,8 +12,7 @@ production apps, APIs, and background systems with AI in the loop.
 
 #### Currently
 
-How to ship Rails faster with AI without losing the craft — prompts as
-conventions, skills as documentation, agents that respect the Rails Way.
+How to ship Rails faster with AI without losing the craft.
 Shipping Mastra agents!
 I write about it at [OffTheRails](https://fedesapuppo.github.io/resume-website/#off-the-rails).
 
