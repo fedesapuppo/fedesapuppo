@@ -19,4 +19,4 @@ I write about it at [OffTheRails](https://fedesapuppo.github.io/resume-website/#
 
 #### Reach me
 
-📧 fedesapuppo@hotmail.com · 💼 [LinkedIn](https://linkedin.com/in/federicosapuppo) · 🌐 [Resume](https://fedesapuppo.github.io/resume-website/)
+📧 fedesapuppo@hotmail.com · 💼 [LinkedIn](https://linkedin.com/in/federicosapuppo) · 🌐 [Website](https://fedesapuppo.com/)
