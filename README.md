@@ -15,6 +15,7 @@ production apps, APIs, and background systems with AI in the loop.
 How to ship Rails faster with AI without losing the craft.
 Shipping Mastra agents!
 I write about it at [OffTheRails](https://fedesapuppo.github.io/resume-website/#off-the-rails).
+I also recruit Latam accountants for U.S. businesses: [Website](https://crossledger.net/)
 
 #### Reach me
 
