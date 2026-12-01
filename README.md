@@ -5,10 +5,10 @@ production apps, APIs, and background systems with AI in the loop.
 
 #### What I work on
 
-- **Rails, end to end** — APIs, Postgres, background jobs, AWS deploys
-- **Test-backed refactors** — RSpec, Capybara, killing tech debt without breaking prod
-- **Accessibility & performance** — WCAG 2.1 AA, query optimization, real cost reductions
-- **Open source** — contributor to [Rails](https://contributors.rubyonrails.org/contributors/federico-sapuppo/commits) and [Omarchy](https://github.com/basecamp/omarchy)
+- **Rails, end to end**: APIs, Postgres, background jobs, AWS deploys
+- **Test-backed refactors**: RSpec, Capybara, killing tech debt without breaking prod
+- **Accessibility & performance**: WCAG 2.1 AA, query optimization, real cost reductions
+- **Open source**: contributor to [Rails](https://contributors.rubyonrails.org/contributors/federico-sapuppo/commits) and [Omarchy](https://github.com/basecamp/omarchy)
 
 #### Currently
 
